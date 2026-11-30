@@ -47,4 +47,4 @@ Git and GitHub are important in software development and data analysis because t
 **Conclusion:**\
 Git and GitHub are essential tools for developers. Git helps track and manage code changes, while GitHub helps store and share code online. Both tools make software development easier, organized, and more efficient.
 
-Add a simple real-world exampleInclude common Git and GitHub commands
+Add a simple real-world exampleInclude common Git and GitHub commands ...........
