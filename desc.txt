@@ -1,6 +1,6 @@
 # GIT AND GITHUB
 
-## 1. What is Git?
+#1. What is Git?
 
 **Definition:**\
 Git is a free and open-source Version Control System (VCS) used to track changes in files and source code during software development.
@@ -16,7 +16,7 @@ Git helps developers manage and maintain different versions of their projects. I
 4. Supports teamwork and collaboration.
 5. Manages different versions of a project.
 
-## 2. What is GitHub?
+# 2. What is GitHub?
 
 **Definition:
 GitHub is an online platform used to store, manage, share, and collaborate on software development projects using Git.
@@ -33,14 +33,14 @@ GitHub provides cloud-based storage for code repositories. Developers can upload
 5. Provides online repositories.
 6. Supports open-source development.
 
-## 3. Difference Between Git and GitHub
+# 3. Difference Between Git and GitHub
 
 1. Git is a Version Control System, whereas GitHub is an online code-hosting platform.
 2. Git tracks changes in files, whereas GitHub stores and shares repositories online.
 3. Git works mainly on a local computer, whereas GitHub works through the internet.
 4. Git is a tool, whereas GitHub is a platform that uses Git.
 
-## 4. Importance of Git and GitHub
+# 4. Importance of Git and GitHub
 
 Git and GitHub are important in software development and data analysis because they help developers manage code, track changes, collaborate with team members, store projects, and maintain a history of their work.
 
