@@ -1,2 +1,2 @@
 # git_learning
-this is used for learning git 
+this is used for git learning 
